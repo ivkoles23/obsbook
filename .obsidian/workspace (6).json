@@ -1,0 +1,244 @@
+{
+  "main": {
+    "id": "48cb0b748ef20134",
+    "type": "split",
+    "children": [
+      {
+        "id": "b56421d059de0bb2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e6c27b999b43e34a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Летопись/2016-2023 - Санкт-Петербург/2021-12-31.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2021-12-31"
+            }
+          },
+          {
+            "id": "58769e4d5f934b58",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Летопись/2003-2006 - Хабаровск/2004-04-15.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2004-04-15"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2bc5c05ce0601283",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ae4518170b3ee52",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "012aba8de67e80e7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "8d3a3d02cdbdd9ab",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "8af732ab57a089e1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 347.5
+  },
+  "right": {
+    "id": "da0e5e9a5a98c986",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca96436dd5136515",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da785b1a61facf3a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2024-10-26.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 2024-10-26"
+            }
+          },
+          {
+            "id": "36f3e8309768eadf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2024-10-26.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 2024-10-26"
+            }
+          },
+          {
+            "id": "95a98251adbe8e1f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "3d5b49c8bb2b1bc3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2024-10-26.md"
+              },
+              "icon": "lucide-list",
+              "title": "Структура 2024-10-26"
+            }
+          },
+          {
+            "id": "89cb9ffaf0cbd6c9",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 226.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false
+    }
+  },
+  "active": "e6c27b999b43e34a",
+  "lastOpenFiles": [
+    "Книги/Самолет без нее.md",
+    "_Входящие/Хочу прочитать.md",
+    "Книги/Завтра.md",
+    "_Входящие/Без названия.md",
+    "! Каталог/Люди.base",
+    "! Каталог/Летопись.base",
+    "! Каталог/Книги.base",
+    "Летопись/Хайнань. Центр буддизма.md",
+    "Летопись/Хайнань. Пляж Ялуньвань.md",
+    "Летопись/Хайнань. Первый день.md",
+    "Летопись/Хайнань. Остров обезьян.md",
+    "Летопись/Хайнань. Массаж.md",
+    "Летопись/Хайнань. Манго. Бренди.md",
+    "Летопись/Хайнань. Магазины.md",
+    "Летопись/Хайнань. Киевская Русь.md",
+    "Летопись/Хайнань. Дорога. Ночь в Пекине.md",
+    "Летопись/Хайнань. День второй.md",
+    "Летопись/Хайнань. Вечерняя Санья.md",
+    "Летопись/Хайнань. Атракционы.md",
+    "Летопись/Так говорит Сонечка.md",
+    "Летопись/Так говорит Лёва.md",
+    "Летопись/Таиланд. Торговые центры.md",
+    "Летопись/Таиланд. Праздник летающих фонариков.md",
+    "Летопись/Таиланд. Парк Мини-Сиам.md",
+    "Летопись/Таиланд. Остров Ко Ларн.md",
+    "Летопись/Таиланд. Ночной рынок.md",
+    "Летопись/Таиланд. День экономии.md",
+    "Летопись/Таиланд. День рождения Сони.md",
+    "Летопись/Таиланд. День прилета.md",
+    "! Каталог",
+    "_Входящие/Дневник.base",
+    "_Входящие/Base_Люди.base",
+    "_Входящие/Base_Книги.base",
+    "__Resources/Media/Pasted image 20251011110651.png",
+    "__Resources/Media/Pasted image 20250904095750.png",
+    "__Resources/Media/Ставка_Seamax_Парфино-Long Beach_дек.20.pdf",
+    "__Resources/Media/Products presentation.docx",
+    "__Resources/Media/Pasted image 20250831095309.png",
+    "__Resources/Media/Pasted image 20250825164002.png",
+    "__Resources/Media/Pasted image 20250825163521.png",
+    "__Resources/Media/Pasted image 20250825162935.png",
+    "__Resources/Media/Pasted image 20250825162128.png",
+    "__Resources/Media/Pasted image 20250825160919.png",
+    "__Resources/Media/Pasted image 20250825155213.png",
+    "__Resources/Media/Pasted image 20250825153937.png",
+    "Не подтвержден 635439.crdownload",
+    "Без названия.canvas",
+    "Летопись/2006-2013 - Ново-Ленино/Без названия.canvas"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "aestheticStyle": "glass",
+  "menuCommands": [
+    {
+      "id": "markdown:add-metadata-property",
+      "name": "Добавить свойство файла",
+      "icon": "lucide-plus-circle",
+      "hotkeys": [
+        {
+          "modifiers": [
+            "Mod"
+          ],
+          "key": ";"
+        }
+      ]
+    },
+    {
+      "id": "cmenu-plugin:editor:insert-embed",
+      "name": "cMenu: Add embed",
+      "icon": "note-glyph"
+    },
+    {
+      "id": "cmenu-plugin:editor:insert-wikilink",
+      "name": "cMenu: Add internal link",
+      "icon": "bracket-glyph"
+    },
+    {
+      "id": "cmenu-plugin:editor:insert-tag",
+      "name": "cMenu: Add tag",
+      "icon": "price-tag-glyph"
+    },
+    {
+      "id": "insert-template",
+      "name": "Шаблоны: Вставить шаблон",
+      "icon": "lucide-copy"
+    },
+    {
+      "id": "editor:toggle-bullet-list",
+      "name": "Список",
+      "icon": "lucide-list"
+    },
+    {
+      "id": "cmenu-plugin:editor:toggle-bold",
+      "name": "cMenu: Toggle bold",
+      "icon": "bold-glyph"
+    },
+    {
+      "id": "cmenu-plugin:underline",
+      "name": "cMenu: Toggle underline",
+      "icon": "underline-glyph"
+    }
+  ],
+  "appendMethod": "workspace",
+  "shouldShowMenuOnSelect": false,
+  "cMenuVisibility": true,
+  "cMenuBottomValue": 4.25,
+  "cMenuNumRows": 9
+}

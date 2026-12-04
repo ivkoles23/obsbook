@@ -1,0 +1,40 @@
+filters:
+  and:
+    - file.inFolder("Книги")
+properties:
+  file.embeds:
+    displayName: Обложка
+views:
+  - type: table
+    name: Таблица
+    order:
+      - file.name
+      - Автор
+      - Жанр
+      - tags
+      - Прочитана
+      - Дата
+      - Оценка
+      - Раздел
+    sort:
+      - property: Раздел
+        direction: ASC
+      - property: Категория
+        direction: ASC
+      - property: Дата прочтения
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 228
+      note.Автор: 186
+      note.tags: 293
+      note.Оценка: 120
+  - type: cards
+    name: Карточки
+    order:
+      - file.name
+      - Раздел
+    image: note.Обложка
+    imageAspectRatio: 1.5
+    cardSize: 220

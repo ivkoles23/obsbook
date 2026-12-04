@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "48cb0b748ef20134",
+    "type": "split",
+    "children": [
+      {
+        "id": "b56421d059de0bb2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58769e4d5f934b58",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Новая вкладка"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2bc5c05ce0601283",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ae4518170b3ee52",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "012aba8de67e80e7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "8d3a3d02cdbdd9ab",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "8af732ab57a089e1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 347.5
+  },
+  "right": {
+    "id": "da0e5e9a5a98c986",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca96436dd5136515",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da785b1a61facf3a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2024-10-26.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 2024-10-26"
+            }
+          },
+          {
+            "id": "36f3e8309768eadf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2024-10-26.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 2024-10-26"
+            }
+          },
+          {
+            "id": "95a98251adbe8e1f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "3d5b49c8bb2b1bc3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2024-10-26.md"
+              },
+              "icon": "lucide-list",
+              "title": "Структура 2024-10-26"
+            }
+          },
+          {
+            "id": "89cb9ffaf0cbd6c9",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 226.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false
+    }
+  },
+  "active": "58769e4d5f934b58",
+  "lastOpenFiles": [
+    "Летопись/Еще хожу по врачам.md",
+    "Летопись/2016-2023 - Санкт-Петербург/Еще хожу по врачам.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-27.md",
+    "Летопись/Как я не уехал на СВО.md",
+    "Летопись/Хождение по врачам.md",
+    "Летопись/20 лет первому поцелую.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-26.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-25.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-24.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-21.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-20.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-17.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-14.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-11.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-10.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-03.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-08.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-07.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-04.md",
+    "Летопись/Мобилизация на СВО.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-02.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-10-01.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-09-30.md",
+    "Летопись/2016-2023 - Санкт-Петербург/2022-09-29.md",
+    "! Каталог/Летопись.base",
+    "Летопись/2016-2023 - Санкт-Петербург/20 лет первому поцелую.md",
+    "Летопись/Зима подходит к концу.md",
+    "__Resources/Media/Pasted image 20251109122008.png",
+    "! Каталог/Люди.base",
+    "! Каталог/Книги.base",
+    "! Каталог",
+    "_Входящие/Дневник.base",
+    "_Входящие/Base_Люди.base",
+    "_Входящие/Base_Книги.base",
+    "__Resources/Media/Pasted image 20251011110651.png",
+    "__Resources/Media/Pasted image 20250904095750.png",
+    "__Resources/Media/Ставка_Seamax_Парфино-Long Beach_дек.20.pdf",
+    "__Resources/Media/Products presentation.docx",
+    "__Resources/Media/Pasted image 20250831095309.png",
+    "__Resources/Media/Pasted image 20250825164002.png",
+    "__Resources/Media/Pasted image 20250825163521.png",
+    "__Resources/Media/Pasted image 20250825162935.png",
+    "__Resources/Media/Pasted image 20250825162128.png",
+    "__Resources/Media/Pasted image 20250825160919.png",
+    "__Resources/Media/Pasted image 20250825155213.png",
+    "Не подтвержден 635439.crdownload",
+    "Без названия.canvas",
+    "Летопись/2006-2013 - Ново-Ленино/Без названия.canvas"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "accentColor": "#f70233",
+  "theme": "system",
+  "cssTheme": "",
+  "enabledCssSnippets": [
+    "body"
+  ],
+  "showRibbon": true
+}

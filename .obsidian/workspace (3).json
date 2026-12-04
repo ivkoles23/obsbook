@@ -1,0 +1,245 @@
+{
+  "main": {
+    "id": "48cb0b748ef20134",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1f17c69b790df16",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ed4570c3eedf59e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Люди/Родственники/Поколение 2/Хондель Константин.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Хондель Константин"
+            }
+          },
+          {
+            "id": "3e086cb5a92c0160",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Летопись/2003-2006 - Хабаровск/2004-12-29.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2004-12-29"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2bc5c05ce0601283",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ae4518170b3ee52",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "012aba8de67e80e7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "8d3a3d02cdbdd9ab",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "8af732ab57a089e1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 325.5
+  },
+  "right": {
+    "id": "da0e5e9a5a98c986",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca96436dd5136515",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da785b1a61facf3a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "2024-10-26.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 2024-10-26"
+            }
+          },
+          {
+            "id": "36f3e8309768eadf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "2024-10-26.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 2024-10-26"
+            }
+          },
+          {
+            "id": "95a98251adbe8e1f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "3d5b49c8bb2b1bc3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "2024-10-26.md"
+              },
+              "icon": "lucide-list",
+              "title": "Структура 2024-10-26"
+            }
+          },
+          {
+            "id": "89cb9ffaf0cbd6c9",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 345.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Создать новую базу": false,
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false
+    }
+  },
+  "active": "3e086cb5a92c0160",
+  "lastOpenFiles": [
+    "Летопись/2003-2006 - Хабаровск/2005-12-23.md",
+    "Летопись/2003-2006 - Хабаровск/2004-05-21.md",
+    "Летопись/2003-2006 - Хабаровск/2003-12-23.md",
+    "_Входящие/Говорит Сонечка.md",
+    "_Входящие/Говорит Лева.md",
+    "_Входящие/Вопросы к родственникам.md",
+    "Люди/Родственники/Поколение 0/Колесникова Евгения.md",
+    "Люди/Родственники/Поколение -1/Койпиш Светлана.md",
+    "Люди/Родственники/Поколение -1/Койпиш Николай.md",
+    "Люди/Родственники/Поколение 0/Койпиш Екатерина.md",
+    "Люди/Родственники/Поколение 0/Койпиш Максим.md",
+    "Люди/Родственники/Поколение 0/Колесников Иван.md",
+    "Люди/Родственники/Поколение 2/Хондель Константин.md",
+    "Люди/Родственники/Поколение 1/Шишмарев Александр.md",
+    "Люди/Родственники/Поколение 1/Хондель Татьяна.md",
+    "Люди/Родственники/Поколение 1/Хондель Ольга.md",
+    "Люди/Родственники/Поколение 1/Сурженко Николай.md",
+    "Люди/Родственники/Поколение 1/Сурженко Артем.md",
+    "Люди/Родственники/Поколение 1/Саламатина Полина.md",
+    "Люди/Родственники/Поколение 1/Саламатин Даниил.md",
+    "Люди/Родственники/Поколение 1/Леонов Руслан.md",
+    "Люди/Родственники/Поколение 1/Комарова Диана.md",
+    "Люди/Родственники/Поколение 1/Комаров Евгений Е..md",
+    "Люди/Родственники/Поколение 1/Комаров Артур.md",
+    "Люди/Родственники/Поколение 1/Колесникова София.md",
+    "Люди/Родственники/Поколение 1/Колесников Лев.md",
+    "__Resources/Media/Старчевский_Николай.jpg",
+    "__Resources/Media/Старчевский_Алексей.jpg",
+    "Без названия.canvas",
+    "__Resources/Media/Pasted image 20241128120417.png",
+    "__Resources/Media/Pasted image 20241126112659.png",
+    "__Resources/Media/Pasted image 20241126112623.png",
+    "__Resources/Media/Pasted image 20241126112613.png",
+    "__Resources/Media/Pasted image 20241126112600.png",
+    "__Resources/Media/Pasted image 20241030120012.png",
+    "__Resources/Media/Pasted image 20241030115939.png",
+    "__Resources/Media/2024.10.26 - Первые трехочковые Льва.mp4",
+    "__Resources/Media/Саламатин_Даниил.jpg",
+    "Люди/Родственники/Поколение 2",
+    "Люди/Родственники/Поколение -----5",
+    "Люди/Родственники/Поколение ----4",
+    "Люди/Родственники/Поколение ---3",
+    "Люди/Родственники/Поколение  -1/Без названия",
+    "Люди/Родственники/Поколение --2",
+    "Люди/Родственники/Поколение -1",
+    "Люди/Родственники/Поколение 1",
+    "Люди/Родственники/Поколение 0",
+    "Летопись/2006-2013 - Ново-Ленино/Без названия.canvas"
+  ]
+}

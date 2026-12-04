@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "aebaea75a214a6a2",
+    "type": "split",
+    "children": [
+      {
+        "id": "31fec658e1f34f13",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "018d48d99cb7d48e",
+            "type": "leaf",
+            "state": {
+              "type": "bases",
+              "state": {
+                "file": "! Каталог/Книги.base",
+                "viewName": "Таблица"
+              },
+              "icon": "lucide-table",
+              "title": "Книги"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "78be9e5a2fabca46",
+    "type": "split",
+    "children": [
+      {
+        "id": "230726de0dab8a20",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2aba7d00674b7d26",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "3edf99c28c5edecd",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          },
+          {
+            "id": "730dcf4f9d4a0500",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d0cb3711d959bdbe",
+    "type": "split",
+    "children": [
+      {
+        "id": "96cd3af795abafb0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c961d6a05ad42d17",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "! Каталог/Книги.base",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для Книги"
+            }
+          },
+          {
+            "id": "5ac4928e2b06f32f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "! Каталог/Книги.base",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из Книги"
+            }
+          },
+          {
+            "id": "9cadd4fa28e994a3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "37a4d66302355bb8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "! Каталог/Книги.base",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Книги"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "bases:Создать новую базу": false
+    }
+  },
+  "active": "018d48d99cb7d48e",
+  "lastOpenFiles": [
+    "__Resources/Media/Книги/Mishel_Byussi__Samolet_bez_nee.webp",
+    "Летопись/Зима подходит к концу.md",
+    "Летопись/Воспоминания о папе.md",
+    "Летопись/Начало службы. Паек. Письма. Макс.md",
+    "Летопись/Про контейнер и пропуск.md",
+    "Летопись/Призыв на службу.md",
+    "Летопись/Пыльная буря.md",
+    "Летопись/Дела в отпуске и возвращение в Хабаровск.md",
+    "Книги/Без усилий.md",
+    "Летопись/Посылка из Иркутска.md",
+    "Летопись/Мобилизация на СВО.md",
+    "Летопись/Письмо Лене Любчак.md",
+    "Книги/Бесы.md",
+    "Летопись/Болезнь мамы. Присяга Макса.md",
+    "Книги/Безмолвный пациент.md",
+    "Летопись/Поездка в Юлинск.md",
+    "Летопись/На даче у Почебутов.md",
+    "Летопись/Работа и отдых в Иркутске.md",
+    "Летопись/Первые дни после возвращения.md",
+    "Книги/Дикий зверь.md",
+    "Книги/Байки из грота.md",
+    "Летопись/Так говорит Сонечка.md",
+    "Книги/Великая квантовая революция.md",
+    "Книги/Во тьме Эдема.md",
+    "Летопись/По 7 часов наедине с самим собой.md",
+    "Летопись/Отчет за 11 месяцев.md",
+    "! Каталог/Книги.base"
+  ]
+}

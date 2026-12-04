@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "48cb0b748ef20134",
+    "type": "split",
+    "children": [
+      {
+        "id": "c1f17c69b790df16",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0793788eeb878e94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Люди/Родственники/Поколение 1/Колесников Лев.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2bc5c05ce0601283",
+    "type": "split",
+    "children": [
+      {
+        "id": "5ae4518170b3ee52",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "012aba8de67e80e7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "8d3a3d02cdbdd9ab",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "8af732ab57a089e1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "da0e5e9a5a98c986",
+    "type": "split",
+    "children": [
+      {
+        "id": "ca96436dd5136515",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "da785b1a61facf3a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Люди/Родственники/Поколение 1/Колесников Лев.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "36f3e8309768eadf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Люди/Родственники/Поколение 1/Колесников Лев.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "95a98251adbe8e1f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "3d5b49c8bb2b1bc3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Люди/Родственники/Поколение 1/Колесников Лев.md"
+              }
+            }
+          },
+          {
+            "id": "89cb9ffaf0cbd6c9",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {}
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 345.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false
+    }
+  },
+  "active": "0793788eeb878e94",
+  "lastOpenFiles": [
+    "Люди/Родственники/Поколение -1/Колесникова Полина.md",
+    "Люди/Родственники/Поколение -1/Колесников Виктор.md",
+    "Люди/Родственники/Поколение -1/Бухарова Ольга.md",
+    "Люди/Родственники/Поколение -1/Белушенко Олег.md",
+    "Люди/Родственники/Поколение -1/Белушенко Елена.md",
+    "Люди/Родственники/Поколение -1/Белушенко Валерий.md",
+    "Люди/Родственники/Поколение -1/Андреев Евгений.md",
+    "Люди/Родственники/Поколение -1/Андреев Виталий.md",
+    "Люди/Родственники/Поколение 0/Колесников Иван.md",
+    "__Resources/Media/Колесников В.Н.jpg",
+    "Люди/Родственники/00 Список родственников.md",
+    "Люди/Родственники/Поколение -2/Чупров Юрий.md",
+    "Люди/Родственники/Поколение -3/Чупрова Парасковия.md",
+    "Люди/Родственники/Поколение -2/Борисова Тамара.md",
+    "Люди/Родственники/Поколение -2/Борисов Николай.md",
+    "Люди/Родственники/Поколение -3/Чупров Виктор.md",
+    "__Resources/Media/Бухарова Ольга.jpg",
+    "Люди/Родственники/Поколение -3",
+    "Люди/Родственники/Поколение  -1/Без названия",
+    "Люди/Родственники/Поколение -2",
+    "__Resources/Templates/Персона.md",
+    "Люди/Родственники/Поколение -1",
+    "Люди/Родственники/Поколение 1/Без названия.md",
+    "Люди/Родственники/Поколение 1",
+    "Люди/Родственники/Поколение 0",
+    "Люди/Родственники/Поколение -2/Андреев Валерий.md",
+    "Люди/Родственники/Поколение -2/Чупров Валерий.md",
+    "Люди/Родственники/Поколение 0/Саламатина Тамара.md",
+    "__Resources/Media/Чупров Юрий.jpg",
+    "__Resources/Media/Чупров Валерий.jpg",
+    "__Resources/Media/Чупрова Парасковия.jpg",
+    "Люди/Родственники/Поколение -2/Андреева Любовь.md",
+    "__Resources/Media/Чупров Виктор.jpg",
+    "Люди/Родственники/Поколение 0/Колесникова Евгения.md",
+    "Люди/Родственники/Поколение 1/Колесников Лев.md",
+    "__Resources/Media/Колесников Л.И.jpg",
+    "Люди/Родственники/Поколение 1/Колесникова София.md",
+    "__Resources/Media/Колесникова С.И..jpg",
+    "__Resources/Media/Колесникова П.Н.jpg",
+    "Люди/Родные/Папа.md",
+    "__Resources/Media/Колесникова Е.Н.jpg",
+    "Люди/Родственники/Поколение 1/Саламатин Даниил.md",
+    "Летопись/Настоящие дни",
+    "Дневник/2022",
+    "Дневник/2021",
+    "Дневник/2010",
+    "Летопись/2006-2013 - Ново-Ленино/Без названия.canvas"
+  ]
+}

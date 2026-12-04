@@ -1,0 +1,25 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Дата": "date",
+    "Дата прочтения": "date",
+    "Оценка": "text",
+    "Обложка": "text",
+    "Раздел": "multitext",
+    "Период": "multitext",
+    "События": "text",
+    "Дата рождения": "date",
+    "Телефон": "number",
+    "Дата смерти": "date",
+    "Статус": "checkbox",
+    "Автор": "multitext",
+    "Наличие": "multitext",
+    "Категория": "multitext",
+    "Жив": "checkbox",
+    "Город": "multitext",
+    "Связь": "multitext",
+    "Прочитана": "checkbox"
+  }
+}
