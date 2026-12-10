@@ -5,18 +5,8 @@ views:
       and:
         - file.folder == "books_md"
     order:
-      - Название
-      - Автор
+      - file.name
       - Жанр
       - Поджанр
-      - Статус
-      - Дата прочтения
-      - Обложка
-      - Оценка
-      - Страниц
       - ISBN
-      - tags
-      - Наличие
-    sort:
-      - property: Поджанр
-        direction: ASC
+      - Статус
