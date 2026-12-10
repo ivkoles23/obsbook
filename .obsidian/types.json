@@ -21,6 +21,7 @@
     "Город": "multitext",
     "Связь": "multitext",
     "Прочитана": "checkbox",
-    "Жанр": "multitext"
+    "Жанр": "multitext",
+    "Страниц": "number"
   }
 }
