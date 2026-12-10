@@ -16,4 +16,5 @@ views:
       - Наличие
       - Страниц
     columnSize:
+      file.name: 362
       note.ISBN: 165
