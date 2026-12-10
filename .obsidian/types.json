@@ -20,6 +20,7 @@
     "Жив": "checkbox",
     "Город": "multitext",
     "Связь": "multitext",
-    "Прочитана": "checkbox"
+    "Прочитана": "checkbox",
+    "Жанр": "multitext"
   }
 }
